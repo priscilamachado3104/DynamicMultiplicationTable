@@ -1,0 +1,126 @@
+/*
+  File: styles.css
+  Priscila Machado, UMass Lowell
+  Copyright (c) 2025 by Priscila Machado. All rights reserved.
+  Created: Jun, 8th, 2026.
+  Description: External stylesheet for the Dynamic Multiplication Table page.
+  Controls layout, colors, typography, and table styling.
+*/
+
+
+body {
+    font-family:Karla, Martel, serif;
+     background-color:#f3f4f9;
+     color: #67526a;
+    
+/* overall page layout */
+.content-box {
+   
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    
+}
+/* form section styling */
+.form-section {
+     width: 320px;
+     margin: 10px;
+    
+   
+}
+/*header*/
+h1 {
+    padding: 10px;
+    text-align: center;
+    color: #c86b98;
+    border-bottom: 1px solid #ffd6e7;
+}
+}
+
+/*Table styling*/
+#tableContainer {
+    overflow: auto;
+    padding: 10px;
+    margin-left:50px;
+    
+    
+}
+
+#Form {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #ffd6e7;
+
+}
+#Form label {
+    font-weight: bold;
+    font-size: 16px;
+}
+/* Form text input */
+#Form input {
+    width: 100px;
+    background-color: #fffafd;
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    border: 1px solid #f3b8d1;
+    border-radius: 12px;
+    text-align: center;
+}
+/* Table rows and columns */
+th, td {
+    border: 1px solid #f5c6d6;
+    padding: 5px 6px;
+    text-align: center;
+    min-width: 40px;
+    font-size: 13px;
+}
+/* Top row*/
+tr:first-child th {
+    background-color: #f7bfd6;
+    color: #7a4762;
+    position: sticky;
+   
+    
+}
+/* First column */
+th:first-child {
+    background-color: #f7bfd6;
+    color: #7a4762;
+    position: sticky;
+   
+
+    
+}  
+/* remove color from the empty corner cell */
+tr:first-child th:first-child {
+    background-color: transparent;
+    border: none;
+}
+}
+/* error message container*/
+#errorContainer {
+    width: 600px;
+    margin-top: 15px;
+    text-align: left;
+    
+    
+}
+/*error message typography*/
+.error {
+    color: #d95375;
+    font-size:small;
+    
+}
+
+button:hover {
+    background-color: #ee95b7;
+}
+
+#footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #7a4762;
+}
