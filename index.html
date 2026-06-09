@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- 
+File: DynamicMult.table.html
+Priscila Machado, UMass Lowell Computer Science
+Copyright (c) 2026 by Priscila Machado. All rights reserved.
+  Created: Jun, 8th, 2026
+  Description: This assignment creates a dynamic multiplication table using HTML, CSS, and JavaScript. 
+  Users enter minimum and maximum row and column values in a form, and JavaScript generates the table 
+  based on the input. The page includes input validation, error handling, and CSS styling.
+
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Interactive Dynamic Table</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+
+    
+
+</head>
+<body>
+    <h1>Dynamic Multiplication Table</h1>
+    <div class="content-box">
+        
+        <div class="form-section"> 
+            <form id="Form">
+                <label for="">Enter Minimun column Value (-50,50):</label><br>
+                <input type="text" id="Mincolumn" name="Mincolumn"><br>
+            
+                <label for="">Enter Maximum column Value (-50,50):</label><br>
+                <input type="text" id="Maxcolumn" name="Maxcolumn"><br>
+
+                <label for="">Enter Minimun row Value (-50,50):</label><br>
+                <input type="text" id="Minrow" name="Minrow"><br>
+
+                <label for="">Enter Maximum row Value (-50,50):</label><br>
+                <input type="text" id="Maxrow" name="Maxrow"><br>
+
+                <button id="button" type="button" onclick="readValues()">Generate Table</button>
+
+            </form>
+            <div id="errorContainer"></div>
+    
+            
+        </div>
+        
+        <div id="tableContainer"></div>
+        
+    </div>
+    <footer id="footer">Priscila Machado, UMass Lowell Computer Science, Copyright (c) 2026.</footer> 
+    
+    <!--scripts -->
+    <script type="text/javascript" src="script.js"></script>
+
+</body>
+</html>
